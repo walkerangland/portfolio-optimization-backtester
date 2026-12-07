@@ -50,7 +50,11 @@ performance.
 
 ### Sharpe Ratio Comparison
 
-![Sharpe Comparison](images/sharpe_co![Sharpe Comparison](images/sharpe_co![Sh](images/drawdowns.png)
+![Sharpe Comparison](images/sharpe_comparison.png)
+
+### Drawdowns
+
+![Drawdowns](images/drawdowns.png)
 
 ### Transaction Costs
 
@@ -112,7 +116,7 @@ Walker Angland
 University of Georgia - Computer Science
 
 Originally developed as an individual Computational Investing
-final project in Fall 2026, with AI-assistfinal project in Fall 2026, with AI-assistfn.
+final project in Fall 2026, with AI-assisted development, debugging, and documentation.
 
 Private repository. Academic work is not authorized for
 public distribution without instructor permission.
